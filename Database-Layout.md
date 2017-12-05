@@ -1,3 +1,6 @@
+# Event vs Data
+In general *_DATA types are data, that observe something in a more or less continuous manner. For instance, blood glucose is always there, but is observed by the CGM system resulting in GLUCOSE_CGM values. 
+In contrast to *_EVENT types, that are driven by an event actively produced by the user or a system. For instance, a insulin bolus is given actively by the patient and documented by the pump system resulting in BOLUS_NORMAL values.
 
 # Data organization
 |  VaultEntryType | Group | Type | Data Type | Typical Act Time  | One-Hot | ML relevant | Merge To |
